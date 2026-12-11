@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c6of1ncdfsh6a"]
+
+[ext_resource type="Texture2D" uid="uid://bne2fajf1xbl6" path="res://ASSETS/obstacles/rock.png" id="1_nsmno"]
+
+[node name="rock" type="Area2D" unique_id=908658216]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=245077372]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_nsmno")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=391894520]
+scale = Vector2(3, 3)
+polygon = PackedVector2Array(-34.666668, 18.666668, 37.333336, 18.666668, -8, -18.666668, -32, -13.333334)

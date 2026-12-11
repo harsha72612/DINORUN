@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bs5nseqif2h6c"]
+
+[ext_resource type="Script" uid="uid://ohppj84chent" path="res://SCENES/main.gd" id="1_0u8pi"]
+[ext_resource type="PackedScene" uid="uid://cit4k5u80i02b" path="res://SCENES/bg.tscn" id="1_i3vxn"]
+[ext_resource type="PackedScene" uid="uid://4apfcgd0nn47" path="res://SCENES/barrel.tscn" id="2_df0lc"]
+[ext_resource type="PackedScene" uid="uid://cx7wveplayluw" path="res://SCENES/ground.tscn" id="2_jsldp"]
+[ext_resource type="PackedScene" uid="uid://cypgof8gx4st8" path="res://SCENES/dino.tscn" id="3_0u8pi"]
+[ext_resource type="PackedScene" uid="uid://c6of1ncdfsh6a" path="res://SCENES/rock.tscn" id="3_ab6ae"]
+[ext_resource type="PackedScene" uid="uid://bxmjueo08qxhd" path="res://SCENES/stump.tscn" id="4_ceyew"]
+[ext_resource type="Script" uid="uid://wiajxhbnq84k" path="res://SCENES/camera_2d.gd" id="5_ys6xq"]
+[ext_resource type="PackedScene" uid="uid://bexjdjdxdxyf1" path="res://SCENES/hud.tscn" id="6_ys6xq"]
+
+[node name="MAIN" type="Node" unique_id=180641427]
+script = ExtResource("1_0u8pi")
+barrel_scene = ExtResource("2_df0lc")
+rock_scene = ExtResource("3_ab6ae")
+stump_scene = ExtResource("4_ceyew")
+
+[node name="BG" parent="." unique_id=1937074875 instance=ExtResource("1_i3vxn")]
+
+[node name="GROUND" parent="." unique_id=1409676025 instance=ExtResource("2_jsldp")]
+
+[node name="DINO" parent="." unique_id=1337518915 instance=ExtResource("3_0u8pi")]
+position = Vector2(150, 486)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1369551715]
+position = Vector2(576, 324)
+script = ExtResource("5_ys6xq")
+
+[node name="HUD" parent="." unique_id=1191321556 instance=ExtResource("6_ys6xq")]
+
+[node name="ObstacleTimer" type="Timer" parent="." unique_id=1113168958]
+wait_time = 2.0

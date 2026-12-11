@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cx7wveplayluw"]
+
+[ext_resource type="Texture2D" uid="uid://e6r8i4tm37n5" path="res://ASSETS/IMG/BACKGROUND/ground.png" id="1_gkcr7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3moom"]
+size = Vector2(2304, 96)
+
+[node name="GROUND" type="StaticBody2D" unique_id=1409676025]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1080914436]
+position = Vector2(0, 552)
+texture = ExtResource("1_gkcr7")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1927410995]
+position = Vector2(1152, 600)
+shape = SubResource("RectangleShape2D_3moom")

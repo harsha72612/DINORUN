@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dmu6ts86a8o8e"]
+
+[ext_resource type="Texture2D" uid="uid://ctfgdcqec2jmn" path="res://ASSETS/obstacles/Bird.png" id="1_nksi0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_doeus"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvw3b"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qeoeq"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3fh4"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ecbk"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejb3f"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umx7t"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckjc4"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yagan"]
+atlas = ExtResource("1_nksi0")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3moom"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_doeus")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvw3b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qeoeq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3fh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ecbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejb3f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umx7t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckjc4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yagan")
+}],
+"loop": 1,
+"name": &"flyling",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dir7o"]
+size = Vector2(40, 56)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v44rv"]
+radius = 40.0
+
+[node name="bird" type="CharacterBody2D" unique_id=1291018628]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1762748232]
+texture_filter = 1
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_3moom")
+animation = &"flyling"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=177835632]
+position = Vector2(-32, 4)
+shape = SubResource("RectangleShape2D_dir7o")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1233933241]
+position = Vector2(24, -8)
+shape = SubResource("CircleShape2D_v44rv")
